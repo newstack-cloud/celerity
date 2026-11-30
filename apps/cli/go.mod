@@ -26,11 +26,11 @@ require (
 	github.com/go-sql-driver/mysql v1.10.1
 	github.com/jackc/pgx/v5 v5.11.0
 	github.com/minio/minio-go/v7 v7.0.99
-	github.com/newstack-cloud/bluelink/libs/blueprint v0.54.0
-	github.com/newstack-cloud/bluelink/libs/blueprint-state v0.9.1
-	github.com/newstack-cloud/bluelink/libs/common v0.4.0
-	github.com/newstack-cloud/bluelink/libs/deploy-engine-client v0.5.2
-	github.com/newstack-cloud/deploy-cli-sdk v0.9.0
+	github.com/newstack-cloud/bluelink/libs/blueprint v0.57.0
+	github.com/newstack-cloud/bluelink/libs/blueprint-state v0.13.1
+	github.com/newstack-cloud/bluelink/libs/common v0.6.0
+	github.com/newstack-cloud/bluelink/libs/deploy-engine-client v0.6.0
+	github.com/newstack-cloud/deploy-cli-sdk v0.10.2
 	github.com/redis/go-redis/v9 v9.18.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
@@ -136,13 +136,13 @@ require (
 	go.uber.org/atomic v1.11.0 // indirect
 	go.uber.org/multierr v1.10.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/crypto v0.57.0 // indirect
+	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/mod v0.41.0 // indirect
-	golang.org/x/net v0.59.0 // indirect
+	golang.org/x/net v0.60.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
-	golang.org/x/sync v0.23.0 // indirect
+	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
 	gopkg.in/cenkalti/backoff.v1 v1.1.0 // indirect
 	gotest.tools/v3 v3.5.2 // indirect
 )
