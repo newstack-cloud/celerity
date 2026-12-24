@@ -2,6 +2,15 @@
 
 The backend toolkit that gets you moving fast
 
+> [!WARNING]
+> **Celerity has been paused indefinitely since December 2026.** There won't be any new features, bug fixes, security fixes or support, so don't start using it for anything you depend on.
+>
+> - The published packages and runtime images will become out of date and won't be patched.
+> - The CLI never had a release, and deploying from it wasn't finished. Parts of this README describe what was planned.
+> - [Bluelink](https://github.com/newstack-cloud/bluelink), which Celerity is built on, is paused too, and its plugin registry has been shut down.
+>
+> The code stays available under its existing licence. NewStack's open source work is now focused on [lo1](https://lo1.dev).
+
 - [Contributing](./CONTRIBUTING.md)
 - [Architecture Overview](./ARCHITECTURE_OVERVIEW.md)
 - [Docs Site](https://celerity.dev)
