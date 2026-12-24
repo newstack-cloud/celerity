@@ -173,3 +173,17 @@ updates:
       docker-deps:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+
+  # Docker - MinIO image base images
+  - package-ecosystem: "docker"
+    directory: "/images/minio"
+    registries:
+      - dhi
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "deps"
+    groups:
+      docker-deps:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

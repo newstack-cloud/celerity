@@ -24,6 +24,9 @@ this file and the repo's own docs cover what a contribution needs.
   bindings (`sdk/node`, napi-rs; `sdk/python`, PyO3); `proto/` holds the handler IPC protocol.
 - `apps/runtime/core` is its own Cargo workspace, with path dependencies on `libs/runtime`;
   `apps/runtime/nodejs` and `apps/runtime/python` wrap the runtime in images.
+- `images/minio`: MinIO built from source for the CLI's local and test stacks, since MinIO no
+  longer publishes images. `image-minio-release.yml` publishes it when dispatched; it isn't
+  a release-please component.
 - Due to be removed (as of 2026-11-22), since C# will use the IPC protocol as Go does and Java
   is dropped: `sdk/bindgen-*`, `sdk/runtime-bindings`, `sdk/bindings/{java,dotnet}`,
   `scripts/build-test-sdk-bindgen.*`, `lib-java-csharp-sdk-*.yml` and the `runtime-sdk-ffi`
